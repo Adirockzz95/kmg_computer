@@ -20,8 +20,9 @@ How to run the UI:
 * In export section, select Export All
 * Run arm32 binary
 
-/godot_ui contains UI app
-/CAD contains STL files
+dir godot_ui contains UI app
+
+dir CAD contains STL files
 
 
 
