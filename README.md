@@ -3,7 +3,7 @@
 
 A functional recreation of the alien communication computer from the 2003 Bollywood film *Koi Mil Gaya*.
 
-![Koi Mil Gaya Computer Replica](godot_ui/assets/splash.png)
+![Koi Mil Gaya Computer Replica](splash.jpg)
 
 Built using custom electronics, a Raspberry Pi, a CRT display and Godot.
 
@@ -20,9 +20,9 @@ How to run the UI:
 * In export section, select Export All
 * Run arm32 binary
 
-dir godot_ui contains UI app
-
-dir CAD contains STL files
+//godot_ui contains UI app
+//CAD contains STL files
+//elex contains Kicad files
 
 
 
