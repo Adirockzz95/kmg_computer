@@ -3,7 +3,7 @@
 
 A functional recreation of the alien communication computer from the 2003 Bollywood film *Koi Mil Gaya*.
 
-![Koi Mil Gaya Computer Replica](godot_ui/assets/splas.png)
+![Koi Mil Gaya Computer Replica](godot_ui/assets/splash.png)
 
 Built using custom electronics, a Raspberry Pi, a CRT display and Godot.
 
